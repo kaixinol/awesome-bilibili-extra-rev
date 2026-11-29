@@ -533,3 +533,24 @@
   description: Left-click to download JPG, right-click to open the original image in a new tab
   icon:
     - javascript
+- name: bilibili-accelerator
+  link: realzza/bilibili-accelerator
+  from: github
+  description: Safari-friendly Bilibili CDN accelerator for smoother overseas playback.
+  icon:
+    - javascript
+    - web
+- name: bilibili-cdn-optimizer
+  link: SanJerry007/bilibili-cdn-optimizer
+  from: github
+  description: 海外看B站不卡:油猴脚本强制走就近海外CDN(Akamai优先),无需VPN。A userscript forcing Bilibili onto the nearest overseas CDN for fast overseas playback.
+  icon:
+    - javascript
+    - web
+- name: Bilibili-thread-ripper
+  link: MrTangLuyao/Bilibili-thread-ripper
+  from: github
+  description: 强大的海外 B 站卡顿优化脚本
+  icon:
+    - javascript
+    - web

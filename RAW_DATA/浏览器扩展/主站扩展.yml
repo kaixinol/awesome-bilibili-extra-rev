@@ -227,3 +227,11 @@
   description: 通过减少基于账号登录态和浏览历史的个性化推荐，让B站首页内容变得更泛化、更随机、更像公共热门流。
   icon:
     - javascript
+- name: BiliSmooth
+  link: Planetes1mal/BiliSmooth
+  from: github
+  description: Bilibili playback helper for overseas viewers, with live speed, playable buffer, and CDN controls.
+  icon:
+    - javascript
+    - nodejs
+    - web
