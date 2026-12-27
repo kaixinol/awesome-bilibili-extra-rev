@@ -394,3 +394,11 @@
   description: Open-source Bilibili (哔哩哔哩) client for LG webOS TVs — DASH up to 4K/HDR, danmaku, bangumi & live, all driven by the remote.
   icon:
     - javascript
+- name: BiliKino
+  link: LexianLix/BiliKino
+  from: github
+  description: 基于 Rust + Tauri v2 打造的原生 Windows 液态玻璃哔哩哔哩（B站）第三方桌面客户端 · 零广告 · 防 PCDN · AI 省流 · 液态玻璃音乐房 · 多屏直播
+  icon:
+    - rust
+    - windows
+    - typescript
